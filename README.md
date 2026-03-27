@@ -1,2 +1,2 @@
-# PracticasGO
-Solamente es para practicar un nuevo lenguaje
+# SucursalGO
+creacion de un supermecado que puede administrar a sus sucursales
